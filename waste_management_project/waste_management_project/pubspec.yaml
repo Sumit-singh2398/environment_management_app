@@ -1,0 +1,43 @@
+name: waste_management_project
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # External packages
+  google_fonts: ^6.3.1
+  firebase_core: ^4.1.0
+  google_maps_flutter: ^2.13.1
+  geolocator: ^14.0.2
+  latlong2: ^0.9.1
+  firebase_auth: ^6.0.2
+  geocoding: ^4.0.0
+  image_picker: ^1.2.0
+  firebase_storage: ^13.0.1
+  cloud_firestore: ^6.0.1
+  firebase_analytics: ^12.0.1
+  flutter_lints: ^6.0.0
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.12.0   # ⚡ Correct package for launcher icons
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/1024.png  # Make sure the file exists
+
+# ⚡ This must be outside 'flutter:'
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/1024.png"
